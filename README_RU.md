@@ -203,9 +203,9 @@ DBA Trainer рассчитан на офлайн-использование. П�
 
 Новости проекта, заметки по PostgreSQL и Rust, а также другие материалы, связанные с DBA, публикуются в MAX и Telegram:
 
-**MAX:** [MadNinja DBA](https://max.ru/join/q1230eZGqAYgYnU77RpXxSJSDFQNfKwKp6zqsM0071Y)
+**MAX:** [ENZORI](https://max.ru/join/q1230eZGqAYgYnU77RpXxSJSDFQNfKwKp6zqsM0071Y)
 
-**Telegram:** [MadNinja DBA](https://t.me/join/madninja_dba)
+**Telegram:** [ENZORI](https://t.me/join/enzori_log)
 
 Ошибки и предложения по функциональности лучше оформлять через GitHub Issues.
 
