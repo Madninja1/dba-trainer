@@ -201,9 +201,11 @@ Third-party project and product names are used only to identify the technologies
 
 ## Community & feedback
 
-Project updates, PostgreSQL/Rust notes and other DBA work are also published on MAX:
+Project updates, PostgreSQL/Rust notes and other DBA work are also published on MAX AND Telegram:
 
 **MAX:** [MadNinja DBA](https://max.ru/join/q1230eZGqAYgYnU77RpXxSJSDFQNfKwKp6zqsM0071Y)
+
+**Telegram:** [MadNinja DBA](https://t.me/join/madninja_dba)
 
 For bugs and feature requests, please use GitHub Issues.
 
